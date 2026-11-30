@@ -2,6 +2,10 @@
 
 Each line is a model and its revision in manifest.json.
 
+## 2026-12-01
+
+- REL20-14 r1: added
+
 ## 2026-11-30
 
 - RMH12-2 r1: added

@@ -64,6 +64,7 @@
 | [AGM6-3](models/AGM/AGM6-3/) | L 20 × D 10 | 6.2 | ニッケルめっき | [AGM6-3](models/AGM/AGM6-3/AGM6-3.step) |
 | [AGM6-3.5](models/AGM/AGM6-3.5/) | L 20 × D 10 | 6.2 | ニッケルめっき | [AGM6-3.5](models/AGM/AGM6-3.5/AGM6-3.5.step) |
 | [AGM8-5](models/AGM/AGM8-5/) | L 24 × D 12.1 | 8.2 | ニッケルめっき | [AGM8-5](models/AGM/AGM8-5/AGM8-5.step) |
+| [REL20-14](models/REL/REL20-14/) | H 55.3 × W 67.3 × D 30.8 | 20.1 | ブラック | [REL20-14B](models/REL/REL20-14/REL20-14B.step) |
 | [RM10L-6](models/RM/RM10L-6/) | L 33.5 × D 16.8 | 10.2 | ブラック<br>ライトグレー | [RM10L-6B](models/RM/RM10L-6/RM10L-6B.step)<br>[RM10L-6S](models/RM/RM10L-6/RM10L-6S.step) |
 | [RM10S-6](models/RM/RM10S-6/) | L 28.5 × D 14.6 | M10×1.5 | ブラック<br>ライトグレー | [RM10S-6B](models/RM/RM10S-6/RM10S-6B.step)<br>[RM10S-6S](models/RM/RM10S-6/RM10S-6S.step) |
 | [RM12L-7](models/RM/RM12L-7/) | L 35 × D 19 | 12.2 | ブラック<br>ライトグレー | [RM12L-7B](models/RM/RM12L-7/RM12L-7B.step)<br>[RM12L-7S](models/RM/RM12L-7/RM12L-7S.step) |
