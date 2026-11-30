@@ -8,6 +8,7 @@ Each line is a model and its revision in manifest.json.
 - RMH20-4 r1: added
 - RMH20-5 r1: added
 - RMH20-6 r1: added
+- THA452-25 r1: added
 
 ## 2026-11-27
 

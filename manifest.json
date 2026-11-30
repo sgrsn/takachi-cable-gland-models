@@ -8627,6 +8627,148 @@
           "sha256": "782637cdede4e52199933e93e0add17985449cbed7fa55a17db211c6b3e45e89"
         }
       ]
+    },
+    "THA452-25": {
+      "revision": "r1",
+      "series": "THA",
+      "source": {
+        "commit": "38d9300f0d4042a306b215d862f65456743bcc73",
+        "verified": "2026-11-30",
+        "drawing_date": "2020-01-29"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 42.0,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 35.2,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 25.2,
+      "overall_bbox": {
+        "min": [
+          -17.6,
+          -17.6,
+          -8.0
+        ],
+        "max": [
+          17.6,
+          17.6,
+          34.0
+        ]
+      },
+      "variants": [
+        {
+          "model": "THA452-25L",
+          "color": {
+            "en": "Light gray / Gray",
+            "ja": "ライトグレー / グレー"
+          },
+          "parts": [
+            {
+              "name": "THA452-25L_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25L_SealingInsert",
+              "color": "#8C8C8C",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25L_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25L_ConnectorSeal",
+              "color": "#8C8C8C",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25L_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/THA/THA452-25/THA452-25L.step",
+          "sha256": "5e08a9de204761cb18fd579f1be71d0432864d44048ecccb909b997791c13445"
+        },
+        {
+          "model": "THA452-25B",
+          "color": {
+            "en": "Black / Gray",
+            "ja": "ブラック / グレー"
+          },
+          "parts": [
+            {
+              "name": "THA452-25B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25B_SealingInsert",
+              "color": "#8C8C8C",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25B_ConnectorSeal",
+              "color": "#8C8C8C",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/THA/THA452-25/THA452-25B.step",
+          "sha256": "3fd0a51a226e050f9fe20fff21d80aed374d5a72a2eb269b57d894956deda222"
+        },
+        {
+          "model": "THA452-25G",
+          "color": {
+            "en": "Black / Green",
+            "ja": "ブラック / グリーン"
+          },
+          "parts": [
+            {
+              "name": "THA452-25G_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25G_SealingInsert",
+              "color": "#2E7D32",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25G_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25G_ConnectorSeal",
+              "color": "#2E7D32",
+              "alpha": 1.0
+            },
+            {
+              "name": "THA452-25G_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/THA/THA452-25/THA452-25G.step",
+          "sha256": "aa17f0898444a80520af968f9dc86fd2abd07318400a22bfa8e91956224d29f1"
+        }
+      ]
     }
   }
 }
