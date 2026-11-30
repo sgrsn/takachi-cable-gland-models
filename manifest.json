@@ -5845,6 +5845,430 @@
         }
       ]
     },
+    "RMH20-3": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "af6cde3806def58b86361a10f5eca7445af9d0f1",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 49.5,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 30.4,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 20.2,
+      "overall_bbox": {
+        "min": [
+          -15.15,
+          -15.2,
+          -13.1
+        ],
+        "max": [
+          15.15,
+          15.2,
+          36.4
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH20-3B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-3B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-3/RMH20-3B.step",
+          "sha256": "5f30a6ee4d95a69f47c45fea3c3b7ce350d871456f38d30195eaebbb8f351775"
+        },
+        {
+          "model": "RMH20-3S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-3S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-3S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-3/RMH20-3S.step",
+          "sha256": "39d232b9797c78d4065219e5fa5451cd613f3743f8f6479f56de26c09ceb91c2"
+        }
+      ]
+    },
+    "RMH20-4": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "af6cde3806def58b86361a10f5eca7445af9d0f1",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 49.5,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 30.4,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 20.2,
+      "overall_bbox": {
+        "min": [
+          -15.15,
+          -15.2,
+          -13.1
+        ],
+        "max": [
+          15.15,
+          15.2,
+          36.4
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH20-4B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-4B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-4/RMH20-4B.step",
+          "sha256": "09c4d2a9c20eb2efe9e9208ffc40b291a65e22fb870c95ab7fce5cebdd721dc4"
+        },
+        {
+          "model": "RMH20-4S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-4S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-4S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-4/RMH20-4S.step",
+          "sha256": "e535c9a0695f40c0dc007119f53ea436a22abb6857831b2633bca962f202dd89"
+        }
+      ]
+    },
+    "RMH20-5": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "af6cde3806def58b86361a10f5eca7445af9d0f1",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 49.5,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 30.4,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 20.2,
+      "overall_bbox": {
+        "min": [
+          -15.15,
+          -15.2,
+          -13.1
+        ],
+        "max": [
+          15.15,
+          15.2,
+          36.4
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH20-5B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-5B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-5/RMH20-5B.step",
+          "sha256": "eda4a45fa522fb78e38d73c3582bb54bf7fe2d254f361ae190adf7e4ecb42fa2"
+        },
+        {
+          "model": "RMH20-5S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-5S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-5S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-5/RMH20-5S.step",
+          "sha256": "71ea706facdcb22b211b3477507205f8bc1ffc27e3e4095f35e5e214e3ac4602"
+        }
+      ]
+    },
+    "RMH20-6": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "af6cde3806def58b86361a10f5eca7445af9d0f1",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 49.5,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 30.4,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 20.2,
+      "overall_bbox": {
+        "min": [
+          -15.15,
+          -15.2,
+          -13.1
+        ],
+        "max": [
+          15.15,
+          15.2,
+          36.4
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH20-6B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-6B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-6/RMH20-6B.step",
+          "sha256": "214442cbe3b63a1e6ddc676dc8629ede78af732b6d9792f348c3ab9d44ce9052"
+        },
+        {
+          "model": "RMH20-6S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH20-6S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH20-6S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH20-6/RMH20-6S.step",
+          "sha256": "033fda42c1c794e86ade304d34b9d31b774dc18f3a1b16e47f0db89efaa207c4"
+        }
+      ]
+    },
     "RMH25-2": {
       "revision": "r1",
       "series": "RMH",
