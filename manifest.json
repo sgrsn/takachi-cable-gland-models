@@ -5739,6 +5739,324 @@
         }
       ]
     },
+    "RMH12-2": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "380d71111007d24ff992a0f7570a227209119274-dirty",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 35.4,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 21.2,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 12.2,
+      "overall_bbox": {
+        "min": [
+          -10.6,
+          -10.6,
+          -7.5
+        ],
+        "max": [
+          10.6,
+          10.6,
+          27.9
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH12-2B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-2B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-2/RMH12-2B.step",
+          "sha256": "ccb620e3b3f967a6daa24b060a668e134ddb11d8c12e63af08739d68fb933112"
+        },
+        {
+          "model": "RMH12-2S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-2S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-2S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-2/RMH12-2S.step",
+          "sha256": "c4349eb7f24f1739e8eec92613b573791dd942f6c5154a19da7ab9e2963f9fd1"
+        }
+      ]
+    },
+    "RMH12-3": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "380d71111007d24ff992a0f7570a227209119274-dirty",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 35.4,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 21.2,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 12.2,
+      "overall_bbox": {
+        "min": [
+          -10.6,
+          -10.6,
+          -7.5
+        ],
+        "max": [
+          10.6,
+          10.6,
+          27.9
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH12-3B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-3B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-3/RMH12-3B.step",
+          "sha256": "d715cc1fa7f0bf6f9f32bac751ae491f4c9181528fad269d19bea96ef10a6900"
+        },
+        {
+          "model": "RMH12-3S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-3S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-3S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-3/RMH12-3S.step",
+          "sha256": "83182c91b285f19f82e94fc647c68995649d45f79b9c93cbd1101256bc180ded"
+        }
+      ]
+    },
+    "RMH12-4": {
+      "revision": "r1",
+      "series": "RMH",
+      "source": {
+        "commit": "380d71111007d24ff992a0f7570a227209119274-dirty",
+        "verified": "2026-11-30",
+        "drawing_date": "2023-09-04"
+      },
+      "catalog_dimensions": {
+        "L": {
+          "mm": 35.4,
+          "axis": "Z"
+        },
+        "D": {
+          "mm": 21.2,
+          "axis": "Y"
+        }
+      },
+      "mount_hole_mm": 12.2,
+      "overall_bbox": {
+        "min": [
+          -10.6,
+          -10.6,
+          -7.5
+        ],
+        "max": [
+          10.6,
+          10.6,
+          27.9
+        ]
+      },
+      "variants": [
+        {
+          "model": "RMH12-4B",
+          "color": {
+            "en": "Black (approx. RAL 9005)",
+            "ja": "ブラック（近似色 RAL 9005）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-4B_Cap",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4B_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4B_Connector",
+              "color": "#262626",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4B_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4B_LockNut",
+              "color": "#262626",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-4/RMH12-4B.step",
+          "sha256": "e105e1c58addee525a9d5384d56b6da8ef31615d34c9a9039b975a8ba10befc0"
+        },
+        {
+          "model": "RMH12-4S",
+          "color": {
+            "en": "Light gray (approx. RAL 7035)",
+            "ja": "ライトグレー（近似色 RAL 7035）"
+          },
+          "parts": [
+            {
+              "name": "RMH12-4S_Cap",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4S_SealingInsert",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4S_Connector",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4S_ORing",
+              "color": "#141414",
+              "alpha": 1.0
+            },
+            {
+              "name": "RMH12-4S_LockNut",
+              "color": "#C3C3BE",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/RMH/RMH12-4/RMH12-4S.step",
+          "sha256": "837e07da87618d3a090da08672fd818cc8667832cd3936243c5d48e6636ad67a"
+        }
+      ]
+    },
     "RMH20-2": {
       "revision": "r1",
       "series": "RMH",
